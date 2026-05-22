@@ -1,0 +1,9 @@
+[submodule "scalper-iced"]
+	path = scalper-iced
+	url = git@github.com:suenot/scalper-iced.git
+[submodule "scalper-backend-go"]
+	path = scalper-backend-go
+	url = git@github.com:suenot/scalper-backend-go.git
+[submodule "marketmaker-scalper-landing"]
+	path = marketmaker-scalper-landing
+	url = git@github.com:suenot/marketmaker-scalper-landing.git
